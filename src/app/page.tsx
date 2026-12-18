@@ -13,7 +13,7 @@ import {
   Target,
 } from "lucide-react";
 
-import { projects } from "@/content/projects";
+import { featuredProjects } from "@/content/projects";
 import { toolbox } from "@/content/skills";
 import { ProjectCard } from "@/components/project-card";
 import { Reveal } from "@/components/reveal";
@@ -200,8 +200,8 @@ export default function Home() {
             description="Safe, high-level case studies focused on QA thinking and delivery support."
           />
 
-          <div className="projects-grid">
-            {projects.map((project) => (
+          <div className="projects-grid featured">
+            {featuredProjects.map((project) => (
               <Reveal key={project.slug}>
                 <ProjectCard project={project} />
               </Reveal>

@@ -548,8 +548,12 @@ button:focus-visible {
 
 .projects-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 16px;
+}
+
+.projects-grid.featured {
+  grid-template-columns: repeat(2, 1fr);
 }
 
 .project-card {
@@ -1480,6 +1484,7 @@ button:focus-visible {
   }
 
   .projects-grid,
+  .projects-grid.featured,
   .skills-grid,
   .content-grid {
     grid-template-columns: 1fr;

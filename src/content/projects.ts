@@ -2,6 +2,7 @@ export type Project = {
   slug: string;
   name: string;
   category: string;
+  featured?: boolean;
   description: string;
   responsibilities: string[];
   testing: string[];
@@ -16,6 +17,7 @@ export const projects: Project[] = [
     slug: "brac-erp-microfinance",
     name: "BRAC ERP - Microfinance",
     category: "ERP",
+    featured: true,
     description:
       "Quality assurance for an enterprise Microfinance ERP platform, covering core financial and operational workflows, including savings, loan operations, transaction validation, and system integrations.",
     responsibilities: [
@@ -56,6 +58,7 @@ export const projects: Project[] = [
     slug: "brac-lms",
     name: "BRAC LMS - Learning Management System",
     category: "Web",
+    featured: true,
     description:
       "Quality assurance for an enterprise Learning Management System supporting employee training, learning activities, assessments, progress tracking, and performance monitoring.",
     responsibilities: [
@@ -94,4 +97,61 @@ export const projects: Project[] = [
     outcome:
       "Supported dependable validation of employee learning workflows, scoring logic, and management dashboards across release cycles.",
   },
+  {
+    slug: "qsmart-erp",
+    name: "QSmart ERP",
+    category: "ERP",
+    description:
+      "Quality assurance for ERP workflows spanning core business modules.",
+    responsibilities: [
+      "Plan and execute functional test scenarios",
+      "Support regression and release validation",
+    ],
+    testing: ["Functional", "Regression", "Smoke", "UAT"],
+    tools: ["Jira", "TestRail", "Postman", "SQL"],
+    challenge:
+      "Maintaining reliable coverage across connected ERP workflows while keeping test scenarios clear and traceable.",
+    approach:
+      "Used requirement-focused test design, targeted regression coverage, and collaborative issue reporting.",
+    outcome:
+      "Supported informed release validation through structured QA activities.",
+  },
+  {
+    slug: "smart-lotto",
+    name: "Smart Lotto",
+    category: "Web",
+    description: "QA coverage for a web-based application.",
+    responsibilities: [
+      "Perform functional and exploratory testing",
+      "Validate APIs and report issues clearly",
+    ],
+    testing: ["Functional", "Regression", "API", "E2E"],
+    tools: ["Jira", "Postman", "Swagger"],
+    challenge:
+      "Covering important user flows and edge cases without exposing proprietary business rules.",
+    approach:
+      "Created risk-aware scenarios and validated behavior across the application and APIs.",
+    outcome: "Contributed actionable quality feedback to the delivery team.",
+  },
+  {
+    slug: "oms",
+    name: "OMS",
+    category: "Web",
+    description:
+      "Quality assurance for operational web workflows and release readiness.",
+    responsibilities: [
+      "Execute test cases",
+      "Coordinate regression and UAT support",
+    ],
+    testing: ["Functional", "Regression", "UAT"],
+    tools: ["Jira", "TestRail", "Postman"],
+    challenge:
+      "Ensuring changing workflows receive focused validation ahead of release.",
+    approach:
+      "Applied requirement review, clear test cases, and regression checks for affected areas.",
+    outcome:
+      "Helped teams assess release readiness with documented testing evidence.",
+  },
 ];
+
+export const featuredProjects = projects.filter((project) => project.featured);
