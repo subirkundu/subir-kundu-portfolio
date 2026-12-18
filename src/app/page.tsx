@@ -238,7 +238,7 @@ export default function Home() {
               </div>
             </div>
 
-            {toolbox.slice(0, 5).map((group) => (
+            {toolbox.map((group) => (
               <div className="tool-list" key={group.title}>
                 <h3>{group.title}</h3>
 

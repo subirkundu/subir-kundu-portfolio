@@ -3,8 +3,13 @@ export const experience = [
     role: "SQA Engineer",
     company: "BRAC IT",
     period: "Present Role | September 2026 - Current",
-    description: `• Prepared and executed Smoke, Sanity, Functional, Integration, Regression for Microfiance Services.
-• Prepared and executed Smoke, Sanity, Functional, Integration, Regression for Microfiance Services`,
+    description: `• Ensure end-to-end software quality for enterprise platforms including BRAC ERP - Microfinance and BRAC LMS - Learning Management System.
+• Prepare and execute Smoke, Sanity, Functional, Integration, Role-Based, and Regression testing across core financial, operational, and learning workflows.
+• Validate core financial operations, transactions, and external system integrations across UI, REST APIs, and PostgreSQL databases.
+• Perform requirements (CR/SRS) and mockup analysis to validate role-based workflows, user-level training assignments, progress and scoring logic, and management reporting dashboards.
+• Develop and maintain automated UI and API tests using Selenium, Playwright, Postman, Java, and JavaScript to strengthen regression coverage.
+• Manage test cases, traceability, and defect lifecycles in Jira and Zephyr while supporting performance testing with JMeter and k6.
+• Integrate AI-assisted QA workflows using LLMs to accelerate requirements analysis, test case design, and traceability.`,
 
     future: true,
   },
