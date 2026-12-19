@@ -238,20 +238,21 @@ export default function Home() {
               </div>
             </div>
 
-            {toolbox.map((group) => (
-              <div className="tool-list" key={group.title}>
-                <h3>{group.title}</h3>
+            <div className="tool-list">
+              {toolbox.map((group) => (
+                <div className="tool-item" key={group.title}>
+                  <h3>{group.title}</h3>
 
-                <p>
-                  {group.items.slice(0, 4).join(" · ")}
-                </p>
-              </div>
-            ))}
+                  <p>
+                    {group.items.slice(0, 4).join(" · ")}
+                  </p>
+                </div>
+              ))}
+            </div>
 
             <Link
               href="/skills"
               className="text-link"
-              style={{ marginTop: 24 }}
             >
               View all skills
               <ArrowRight size={16} />
