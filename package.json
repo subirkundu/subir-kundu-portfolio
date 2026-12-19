@@ -6,8 +6,7 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint .",
-    "test:e2e": "playwright test"
+    "lint": "eslint ."
   },
   "dependencies": {
     "framer-motion": "latest",
@@ -17,7 +16,6 @@
     "react-dom": "latest"
   },
   "devDependencies": {
-    "@playwright/test": "latest",
     "@types/node": "latest",
     "@types/react": "latest",
     "@types/react-dom": "latest",

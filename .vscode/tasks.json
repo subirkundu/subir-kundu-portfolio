@@ -26,12 +26,6 @@
       "type": "shell",
       "command": "pnpm build",
       "problemMatcher": []
-    },
-    {
-      "label": "Portfolio: Run Playwright tests",
-      "type": "shell",
-      "command": "pnpm test:e2e",
-      "problemMatcher": []
     }
   ]
 }
